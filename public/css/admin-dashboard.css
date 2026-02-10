@@ -1,0 +1,442 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #1e293b, #020617);
+    color: #e5e7eb;
+}
+
+/* TOPBAR */
+.admin-topbar {
+    height: 60px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.admin-logo {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.admin-user {
+    font-size: 14px;
+    opacity: .9;
+}
+
+/* LAYOUT */
+.admin-container {
+    display: flex;
+}
+
+/* SIDEBAR */
+.admin-sidebar {
+    width: 230px;
+    min-height: calc(100vh - 60px);
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-right: 1px solid rgba(255,255,255,0.08);
+}
+
+.admin-sidebar a {
+    display: block;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    color: #cbd5f5;
+    text-decoration: none;
+
+}
+
+.admin-sidebar a.active,
+.admin-sidebar a:hover {
+    background: rgba(99,102,241,0.25);
+    color: #ffffff;
+}
+
+/* CONTENT */
+.admin-content {
+    flex: 1;
+    padding: 30px;
+}
+
+.admin-title {
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+/* STATS */
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.admin-card {
+    background: rgba(255,255,255,0.06);
+    border-radius: 18px;
+    padding: 20px;
+    backdrop-filter: blur(12px);
+}
+
+.admin-card span {
+    font-size: 13px;
+    opacity: .7;
+}
+
+.admin-card h3 {
+    font-size: 26px;
+    margin-top: 8px;
+}
+
+.admin-card.highlight {
+    color: #818cf8;
+}
+
+/* PANEL */
+.admin-panel {
+    background: rgba(255,255,255,0.06);
+    padding: 25px;
+    border-radius: 18px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.admin-panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.admin-panel-header h3 {
+    color: #e5e7eb;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.admin-table thead {
+    background: rgba(255,255,255,0.04);
+}
+
+.admin-table th {
+
+    font-weight: 600;
+    color: #c7d2fe;
+}
+
+.admin-table td {
+
+    color: #e5e7eb;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* TABLE */
+/* table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    font-size: 14px;
+} */
+
+/* USERS PAGE - DARK GLASS THEME */
+
+.users-card {
+    background: rgba(255,255,255,0.06);
+    padding: 25px;
+    border-radius: 18px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.users-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.users-header h3 {
+
+    color: #e5e7eb;
+}
+
+/* BUTTON TAMBAH */
+.btn-add {
+    background: rgba(99,102,241,0.35);
+    color: #ffffff;
+    border: 1px solid rgba(99,102,241,0.6);
+    padding: 8px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.btn-add:hover {
+    background: rgba(99,102,241,0.55);
+}
+
+/* TABLE USERS */
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.users-table thead {
+    background: rgba(255,255,255,0.04);
+}
+
+.users-table th {
+
+    font-weight: 600;
+    color: #c7d2fe;
+}
+
+.users-table td {
+
+    color: #e5e7eb;
+}
+.users-table th,
+.users-table td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+
+/* BUTTON AKSI */
+.btn-edit {
+    background: rgba(34,197,94,0.25);
+    color: #bbf7d0;
+    border: 1px solid rgba(34,197,94,0.4);
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.btn-edit:hover {
+    background: rgba(34,197,94,0.45);
+}
+
+.btn-delete {
+    background: rgba(239,68,68,0.25);
+    color: #fecaca;
+    border: 1px solid rgba(239,68,68,0.45);
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.btn-delete:hover {
+    background: rgba(239,68,68,0.5);
+}
+
+/* ADMIN ORDERS TABLE */
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.orders-table thead {
+    background: rgba(255,255,255,0.04);
+}
+
+.orders-table th,
+.orders-table td {
+    padding: 12px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.orders-table th {
+    color: #c7d2fe;
+    font-weight: 600;
+}
+
+/* STATUS DROPDOWN */
+.status-select {
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: none;
+    font-size: 12px;
+    font-weight: 600;
+    outline: none;
+    cursor: pointer;
+    background: rgba(255,255,255,0.1);
+    color: #e5e7eb;
+}
+
+/* OPTION TEXT */
+.status-select option {
+    color: #020617;
+    background: #ffffff;
+}
+
+/* STATUS WARNA */
+.status-select.pending {
+    background: rgba(234,179,8,0.25);
+    color: #fde68a;
+}
+
+.status-select.process {
+    background: rgba(59,130,246,0.3);
+    color: #bfdbfe;
+}
+
+.status-select.done {
+    background: rgba(34,197,94,0.3);
+    color: #bbf7d0;
+}
+
+/* BUTTON SIMPAN */
+.btn-save {
+    background: rgba(99,102,241,0.35);
+    color: #ffffff;
+    border: 1px solid rgba(99,102,241,0.5);
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-save:hover {
+    background: rgba(99,102,241,0.55);
+}
+
+/* ORDERS HEADER */
+.orders-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.orders-header h3 {
+
+    color: #e5e7eb;
+}
+
+/* BUTTON TAMBAH PESANAN */
+.btn-tambah {
+    background: rgba(99,102,241,0.35);
+    color: #ffffff;
+    border: 1px solid rgba(99,102,241,0.55);
+    padding: 8px 14px;
+    border-radius: 10px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-tambah:hover {
+    background: rgba(99,102,241,0.55);
+}
+
+/* ADMIN REPORTS / REVIEWS */
+
+.admin-review-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.admin-review-card {
+    background: rgba(255,255,255,0.06);
+    padding: 20px;
+    border-radius: 16px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.admin-review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.admin-review-header h4 {
+    margin: 0;
+    font-size: 15px;
+}
+
+.admin-rating {
+    font-size: 14px;
+    color: #facc15;
+}
+
+.admin-paket {
+    font-size: 12px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(99,102,241,0.25);
+    color: #c7d2fe;
+}
+
+.admin-review-text {
+    font-size: 13px;
+    color: #e5e7eb;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.admin-review-card small {
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+/* REVIEW ACTION */
+.admin-review-action {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* BUTTON HAPUS REVIEW */
+.btn-delete-review {
+    background: rgba(239,68,68,0.25);
+    color: #fecaca;
+    border: 1px solid rgba(239,68,68,0.45);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-delete-review:hover {
+    background: rgba(239,68,68,0.5);
+    color: #fff;
+}
+
